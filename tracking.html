@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookShop - Tracking</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <img src="img/logo.jpg" alt="Logo BookShop" class="logo">
+                    <span>BookShop</span>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="dashboard.html" class="nav-link">Dashboard</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="tracking.html" class="nav-link active">Tracking</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <div class="page-header">
+                <h1>Tracking Pengiriman</h1>
+                <p>Lacak status pengiriman pesanan Anda</p>
+            </div>
+
+            <div class="tracking-search">
+                <form id="trackingForm">
+                    <div class="form-group">
+                        <label for="doNumber">Nomor Delivery Order</label>
+                        <input type="text" id="doNumber" name="doNumber" placeholder="Masukkan nomor DO" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Cari</button>
+                </form>
+            </div>
+
+            <div id="trackingResult" style="display: none;">
+                <div class="tracking-info">
+                    <h3>Informasi Pengiriman</h3>
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <label>Nomor DO:</label>
+                            <span id="infoDoNumber">-</span>
+                        </div>
+                        <div class="info-item">
+                            <label>Nama Pemesan:</label>
+                            <span id="infoNama">-</span>
+                        </div>
+                        <div class="info-item">
+                            <label>Ekspedisi:</label>
+                            <span id="infoEkspedisi">-</span>
+                        </div>
+                        <div class="info-item">
+                            <label>Tanggal Kirim:</label>
+                            <span id="infoTanggal">-</span>
+                        </div>
+                        <div class="info-item">
+                            <label>Jenis Paket:</label>
+                            <span id="infoPaket">-</span>
+                        </div>
+                        <div class="info-item">
+                            <label>Total Pembayaran:</label>
+                            <span id="infoTotal">-</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tracking-status">
+                    <h3>Status Pengiriman</h3>
+                    <div class="status-bar">
+                        <div class="status-progress" id="statusProgress"></div>
+                    </div>
+                    <div class="status-text" id="statusText"></div>
+                </div>
+
+                <div class="tracking-history">
+                    <h3>Riwayat Pengiriman</h3>
+                    <div class="timeline" id="timeline">
+                        <!-- Timeline akan diisi oleh JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 BookShop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

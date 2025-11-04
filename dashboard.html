@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookShop - Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <img src="img/logo.jpg" alt="Logo BookShop" class="logo">
+                    <span>BookShop</span>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="dashboard.html" class="nav-link active">Dashboard</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="login.html" class="nav-link">Logout</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <div class="dashboard-header">
+                <h1 id="greeting">Selamat Datang!</h1>
+                <p id="dashboardTime"></p>
+            </div>
+
+            <div class="dashboard-grid">
+                <div class="dashboard-card" onclick="location.href='stok.html'">
+                    <div class="card-icon">📚</div>
+                    <h3>Informasi Stok/Katalog</h3>
+                    <p>Lihat dan kelola katalog buku yang tersedia</p>
+                </div>
+
+                <div class="dashboard-card" onclick="location.href='tracking.html'">
+                    <div class="card-icon">🚚</div>
+                    <h3>Tracking Pengiriman</h3>
+                    <p>Lacak status pengiriman pesanan Anda</p>
+                </div>
+
+                <div class="dashboard-card" onclick="location.href='checkout.html'">
+                    <div class="card-icon">📦</div>
+                    <h3>Laporan Pemesanan</h3>
+                    <p>Lihat dan kelola pesanan Anda</p>
+                </div>
+
+                <div class="dashboard-card" onclick="showHistoryModal()">
+                    <div class="card-icon">📊</div>
+                    <h3>History Transaksi</h3>
+                    <p>Riwayat semua transaksi yang pernah dilakukan</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal History Transaksi -->
+    <div id="historyModal" class="modal">
+        <div class="modal-content" style="max-width: 800px; max-height: 80vh;">
+            <span class="close">&times;</span>
+            <h3>History Transaksi</h3>
+            <div class="filter-controls">
+                <select id="filterStatus" class="form-control">
+                    <option value="">Semua Status</option>
+                    <option value="selesai">Selesai</option>
+                    <option value="diproses">Diproses</option>
+                    <option value="dikirim">Dikirim</option>
+                    <option value="dibatalkan">Dibatalkan</option>
+                </select>
+                <input type="month" id="filterMonth" class="form-control">
+                <button class="btn btn-secondary" id="resetFilter">Reset Filter</button>
+            </div>
+            <div class="transactions-list" id="transactionsList">
+                <!-- Data transaksi akan diisi oleh JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 BookShop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

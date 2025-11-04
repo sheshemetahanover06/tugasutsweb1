@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookShop - Checkout</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <img src="img/logo.jpg" alt="Logo BookShop" class="logo">
+                    <span>BookShop</span>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="dashboard.html" class="nav-link">Dashboard</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="checkout.html" class="nav-link active">Checkout</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <div class="page-header">
+                <h1>Checkout Pemesanan</h1>
+            </div>
+
+            <div class="checkout-container">
+                <div class="checkout-form">
+                    <h3>Informasi Pemesan</h3>
+                    <form id="customerForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="customerName">Nama Lengkap</label>
+                                <input type="text" id="customerName" name="customerName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="customerEmail">Email</label>
+                                <input type="email" id="customerEmail" name="customerEmail" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="customerPhone">No. Telepon</label>
+                                <input type="tel" id="customerPhone" name="customerPhone" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="customerAddress">Alamat Lengkap</label>
+                                <textarea id="customerAddress" name="customerAddress" rows="3" required></textarea>
+                            </div>
+                        </div>
+                    </form>
+
+                    <h3>Informasi Pembayaran</h3>
+                    <form id="paymentForm">
+                        <div class="form-group">
+                            <label for="paymentMethod">Metode Pembayaran</label>
+                            <select id="paymentMethod" name="paymentMethod" required>
+                                <option value="">Pilih metode pembayaran</option>
+                                <option value="transfer">Transfer Bank</option>
+                                <option value="creditcard">Kartu Kredit</option>
+                                <option value="debitcard">Kartu Debit</option>
+                                <option value="ewallet">E-Wallet</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="cardNumber">Nomor Kartu</label>
+                            <input type="text" id="cardNumber" name="cardNumber" placeholder="1234 5678 9012 3456">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="expiryDate">Tanggal Kadaluarsa</label>
+                                <input type="text" id="expiryDate" name="expiryDate" placeholder="MM/YY">
+                            </div>
+                            <div class="form-group">
+                                <label for="cvv">CVV</label>
+                                <input type="text" id="cvv" name="cvv" placeholder="123">
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="order-summary">
+                    <h3>Ringkasan Pesanan</h3>
+                    <div class="order-items" id="orderItems">
+                        <!-- Item pesanan akan diisi oleh JavaScript -->
+                    </div>
+                    <div class="order-total">
+                        <div class="total-row">
+                            <span>Subtotal:</span>
+                            <span id="subtotal">Rp 0</span>
+                        </div>
+                        <div class="total-row">
+                            <span>Ongkos Kirim:</span>
+                            <span id="shipping">Rp 15.000</span>
+                        </div>
+                        <div class="total-row grand-total">
+                            <span>Total:</span>
+                            <span id="grandTotal">Rp 15.000</span>
+                        </div>
+                    </div>
+                    <button type="button" class="btn btn-primary btn-block" id="confirmOrderBtn">Konfirmasi Pesanan</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 BookShop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

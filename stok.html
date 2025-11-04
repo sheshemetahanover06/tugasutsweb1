@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookShop - Stok Buku</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <img src="img/logo.jpg" alt="Logo BookShop" class="logo">
+                    <span>BookShop</span>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="dashboard.html" class="nav-link">Dashboard</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="stok.html" class="nav-link active">Stok</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <div class="page-header">
+                <h1>Katalog Buku</h1>
+                <button class="btn btn-primary" id="addBookBtn">Tambah Buku Baru</button>
+            </div>
+
+            <div class="books-grid" id="booksContainer">
+                <!-- Data buku akan diisi oleh JavaScript -->
+            </div>
+
+            <!-- Form Tambah Buku -->
+            <div id="addBookForm" class="add-book-form" style="display: none;">
+                <h3>Tambah Buku Baru</h3>
+                <form id="newBookForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="newKode">Kode Barang</label>
+                            <input type="text" id="newKode" name="newKode" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="newNama">Nama Barang</label>
+                            <input type="text" id="newNama" name="newNama" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="newJenis">Jenis Barang</label>
+                            <input type="text" id="newJenis" name="newJenis" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="newEdisi">Edisi</label>
+                            <input type="text" id="newEdisi" name="newEdisi" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="newStok">Stok</label>
+                            <input type="number" id="newStok" name="newStok" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="newHarga">Harga</label>
+                            <input type="text" id="newHarga" name="newHarga" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="newCover">Cover Image URL</label>
+                        <input type="text" id="newCover" name="newCover">
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Simpan</button>
+                        <button type="button" class="btn btn-secondary" id="cancelAddBtn">Batal</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 BookShop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
